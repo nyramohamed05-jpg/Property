@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/brands.css">
+</head>
+<body>
+    <main>
+        <nav class="navbar navbar-expand-lg navbar-dark py-3 fixed-top mt-2">
+            <div class="container bg-success bg-opacity-90 rounded-2 shadow px-4 py-3">
+                <a class="navbar-brand fw-bold" href="#">Property</a>
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Properties</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="heroCarousel" class="carousel slide carousel-fade bg-dark position-relative" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner ">
+                <div class="carousel-item active vh-100 position-relative">
+                    <img src="img/hero_bg_1.jpg" class="d-block w-100 h-100 object-fit-cover hero-img">
+                </div>
+                <div class="carousel-item vh-100 position-relative">
+                    <img src="img/hero_bg_2.jpg" class="d-block w-100 h-100 object-fit-cover hero-img">
+                </div>
+                <div class="carousel-item vh-100 position-relative">
+                    <img src="img/hero_bg_3.jpg" class="d-block w-100 h-100 object-fit-cover hero-img">
+                </div>
+            </div>
+
+            <div class=" position-absolute top-50 start-50 w-100 translate-middle px-3 z-2 text-center text-white">
+                <h1 class="fw-bold mb-4">Contact Us</h1>
+                <p><a href="index.html" class="text-secondary text-decoration-none">Home</a> / <a href="contact.html" class="text-light text-decoration-none">Contact us</a></p>
+            </div>
+        </div>
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4 col-lg-12">
+                        <div class="d-flex mb-4">
+                            <div class="icon-box me-3"><i class="fa-solid fa-location-dot fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold">Location:</h6>
+                                <p class="text-muted mb-0">43 Raymouth Rd. Baltemoer,<br>London 3910</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="icon-box me-3"><i class="fa-solid fa-clock fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold">Open Hours:</h6>
+                                <p class="text-muted mb-0">Sunday-Friday:<br>11:00 AM - 23:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="icon-box me-3"><i class="fa-solid fa-envelope fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold">Email:</h6>
+                                <p class="text-muted mb-0">info@Untree.co</p>
+                            </div>
+
+                        </div>
+                        <div class="d-flex">
+                            <div class="icon-box me-3"><i class="fa-solid fa-phone fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold">Call:</h6>
+                                <p class="text-muted mb-0">+1 1234 55488 55</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-8 col-lg-12">
+                        <form action="https://formsubmit.co/nourmuhammed944@gmail.com" method="POST" id="contact-form" class=" text-capitalize bg-white p-3  p-lg-5 rounded-5 ">
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <input id="YourName" type="text" class="form-control" placeholder="Your Name">
+                                    <span class="text-danger  fw-medium ms-4" ></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <input id="YourEmail" type="email" class="form-control" placeholder="Your Email">
+                                    <span class="text-danger  fw-medium ms-4" ></span>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input id="phoneNumber" type="number" class="form-control" placeholder="Your Phone">
+                                <span class="text-danger fw-medium ms-4" ></span>
+                            </div>
+                            <div class="mb-3">
+                                <textarea id="massage" class="form-control" rows="6" placeholder="Message"></textarea>
+                                <span class="text-danger   fw-medium ms-4" ></span>
+                            </div>
+                            <button class="btn btn-success px-4 py-2 rounded-pill">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="pt-5 pb-3">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <h6 class="fw-bold text-primary-emphasis">CONTACT</h6>
+                        <p class="text-secondary small">43 Raymouth Rd. Baltemoer, London 3910</p>
+                        <p class="small"><a href="#" class="text-secondary">+1(123)-456-7890</a></p>
+                        <p class="small"><a href="#" class="text-secondary">+1(123)-456-7890</a></p>
+                        <p class="small"><a href="#" class="text-secondary">info@mydomain.com</a></p>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <h6 class="fw-bold text-primary-emphasis">SOURCES</h6>
+                        <div class="row">
+                            <div class="col-6">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-secondary">About us</a></li>
+                                    <li><a href="#" class="text-secondary">Services</a></li>
+                                    <li><a href="#" class="text-secondary">Vision</a></li>
+                                    <li><a href="#" class="text-secondary">Mission</a></li>
+                                    <li><a href="#" class="text-secondary">Terms</a></li>
+                                    <li><a href="#" class="text-secondary">Privacy</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-secondary">Partners</a></li>
+                                    <li><a href="#" class="text-secondary">Business</a></li>
+                                    <li><a href="#" class="text-secondary">Careers</a></li>
+                                    <li><a href="#" class="text-secondary">Blog</a></li>
+                                    <li><a href="#" class="text-secondary">FAQ</a></li>
+                                    <li><a href="#" class="text-secondary">Creative</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12 col-12">
+                        <h6 class="fw-bold text-primary-emphasis">LINKS</h6>
+                        <ul class="list-unstyled small mb-4">
+                            <li><a href="#" class="text-secondary">Our Vision</a></li>
+                            <li><a href="#" class="text-secondary">About us</a></li>
+                            <li><a href="#" class="text-secondary">Contact us</a></li>
+                        </ul>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-pinterest"></i></a>
+                            <a href="#" class="btn btn-secondary rounded-pill shadow-sm icon-btn"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="my-4">
+                <div class="text-center small text-secondary">
+                    <p>Copyright © 2025 . All Rights Reserved. — Designed with love by <a href="#" class=""> Untree.co</a></p>
+                    <p>Distributed by <a href="#" class=""> themewagon</a></p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
